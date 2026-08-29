@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>月額ほぼ0円でつくる、あなただけの集客自動化</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=Shippori+Mincho:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#fbfaf8;        /* warm white base */
+    --paper-2:#f4f2ed;      /* faint panel */
+    --ink:#20302e;          /* soft near-black text */
+    --ink-soft:#5a6a67;     /* muted body */
+    --ink-faint:#93a19e;    /* captions */
+    --turq:#2ba69a;         /* turquoise — thin accent */
+    --turq-deep:#1a7d73;
+    --gold:#b9975b;         /* champagne gold hairline */
+    --gold-soft:#cdb488;
+    --line:#e6e2d9;         /* hairline dividers */
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Zen Kaku Gothic New',sans-serif;
+    color:var(--ink);background:var(--paper);
+    line-height:2.05;font-size:16px;font-weight:400;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  .wrap{max-width:680px;margin:0 auto;padding:0 30px;}
+  .narrow{max-width:540px;}
+
+  /* hairline accents */
+  .rule{width:44px;height:1px;margin:0 auto;background:var(--gold);}
+  .rule-turq{width:1px;height:56px;margin:0 auto;background:linear-gradient(var(--turq),transparent);}
+
+  .eyebrow{
+    display:block;text-align:center;
+    font-family:'Cormorant Garamond',serif;font-style:italic;
+    font-size:17px;letter-spacing:.18em;color:var(--turq-deep);
+    margin-bottom:26px;
+  }
+  h2.sec-title{
+    font-family:'Shippori Mincho',serif;text-align:center;font-weight:600;
+    font-size:clamp(22px,4.6vw,30px);line-height:1.7;
+    letter-spacing:.04em;margin-bottom:20px;color:var(--ink);
+  }
+  .sec-title + .rule{margin-bottom:52px;}
+
+  /* ---------- FIRST VIEW ---------- */
+  .hero{
+    position:relative;text-align:center;
+    padding:38px 30px 96px;
+    background:var(--paper);
+  }
+  .topbar{padding:8px 0 88px;}
+  .brandmark{
+    font-family:'Cormorant Garamond',serif;font-size:16px;
+    letter-spacing:.42em;color:var(--gold);font-weight:500;text-transform:uppercase;
+  }
+  .hero-inner{max-width:600px;margin:0 auto;}
+  .kicker{
+    display:block;font-size:12.5px;letter-spacing:.28em;color:var(--ink-faint);
+    margin-bottom:38px;font-weight:400;
+  }
+  .hero h1{
+    font-family:'Shippori Mincho',serif;font-weight:600;
+    font-size:clamp(28px,6.4vw,44px);line-height:1.6;
+    letter-spacing:.05em;margin-bottom:0;color:var(--ink);
+  }
+  .hero h1 .lead{
+    display:block;font-size:clamp(15px,3.6vw,19px);color:var(--ink-soft);
+    font-weight:400;font-family:'Zen Kaku Gothic New',sans-serif;
+    margin-bottom:36px;letter-spacing:.12em;line-height:1.9;
+  }
+  .hero h1 .big{display:block;}
+  .hero h1 .thin{font-weight:500;}
+  .hero h1 .accent{
+    color:var(--turq-deep);
+    border-bottom:1px solid var(--gold-soft);
+    padding-bottom:2px;
+  }
+  .hero-sub{
+    margin:44px auto 0;max-width:360px;
+    font-size:13.5px;color:var(--ink-faint);line-height:2.3;letter-spacing:.08em;
+    font-weight:400;
+  }
+  .cta-btn{
+    display:inline-flex;align-items:center;gap:14px;
+    font-family:'Zen Kaku Gothic New',sans-serif;font-weight:500;
+    font-size:15px;letter-spacing:.14em;text-decoration:none;
+    padding:18px 44px;transition:all .35s ease;cursor:pointer;
+  }
+  /* primary = thin turquoise outline, quiet luxury */
+  .cta-ghost{
+    color:var(--turq-deep);background:transparent;
+    border:1px solid var(--turq);margin-top:52px;
+  }
+  .cta-ghost:hover{background:var(--turq);color:#fff;border-color:var(--turq);}
+  .cta-arrow{font-size:10px;}
+  .cta-note{
+    margin-top:20px;font-family:'Cormorant Garamond',serif;
+    font-size:13px;letter-spacing:.24em;color:var(--ink-faint);text-transform:uppercase;
+  }
+
+  /* ---------- SECTION SHELL ---------- */
+  .sec{padding:120px 0;}
+  .sec + .sec{border-top:1px solid var(--line);}
+
+  /* ---------- EMPATHY ---------- */
+  .empathy h2.sec-title .u{border-bottom:1px solid var(--turq);padding-bottom:1px;}
+  .task-list{
+    max-width:300px;margin:0 auto 48px;text-align:center;
+  }
+  .task-list span{
+    display:block;padding:14px 0;font-size:15px;color:var(--ink-soft);
+    letter-spacing:.14em;border-bottom:1px solid var(--line);font-weight:400;
+  }
+  .task-list span:last-child{border-bottom:0;}
+  .empathy-body{
+    text-align:center;font-size:15.5px;color:var(--ink-soft);
+    max-width:460px;margin:0 auto;line-height:2.3;
+  }
+  .empathy-body p{margin-bottom:28px;}
+  .empathy-body .turn{
+    font-family:'Shippori Mincho',serif;font-weight:600;
+    font-size:18px;color:var(--ink);letter-spacing:.03em;
+  }
+
+  /* ---------- VIDEO (主役) ---------- */
+  .video-sec{background:var(--paper-2);}
+  .video-sec .vsub{
+    text-align:center;color:var(--ink-faint);max-width:420px;margin:0 auto 52px;
+    font-size:14px;line-height:2.2;letter-spacing:.05em;
+  }
+  .video-frame{
+    max-width:620px;margin:0 auto;
+    border:1px solid var(--line);
+    box-shadow:0 20px 60px rgba(32,48,46,.08);
+    background:#fff;padding:10px;
+  }
+  .video-frame .ratio{position:relative;padding-top:56.25%;background:#0d1b1a;}
+  .video-frame iframe,.video-frame .placeholder{position:absolute;inset:0;width:100%;height:100%;border:0;}
+  .placeholder{
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    background:linear-gradient(160deg,#12302c,#0a1f1c);gap:18px;text-align:center;
+  }
+  .play{
+    width:70px;height:70px;border-radius:50%;
+    border:1px solid var(--gold-soft);
+    display:flex;align-items:center;justify-content:center;
+    background:rgba(43,166,154,.12);
+  }
+  .play::after{content:"";border-left:19px solid var(--gold-soft);border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px;}
+  .placeholder span{font-family:'Cormorant Garamond',serif;font-size:12px;letter-spacing:.3em;color:var(--ink-faint);text-transform:uppercase;}
+
+  .video-points{max-width:420px;margin:56px auto 0;}
+  .video-points .lbl{
+    font-family:'Cormorant Garamond',serif;font-size:13px;letter-spacing:.28em;
+    color:var(--gold);text-transform:uppercase;text-align:center;margin-bottom:22px;
+  }
+  .video-points ul{list-style:none;}
+  .video-points li{
+    padding:15px 0 15px 26px;position:relative;font-size:14.5px;
+    color:var(--ink-soft);letter-spacing:.04em;border-bottom:1px solid var(--line);
+  }
+  .video-points li:last-child{border-bottom:0;}
+  .video-points li::before{
+    content:"";position:absolute;left:0;top:24px;width:6px;height:1px;background:var(--turq);
+  }
+  .video-cta{text-align:center;margin-top:56px;}
+  .video-cta .cta-note{margin-top:16px;}
+
+  /* ---------- BRIDGE ---------- */
+  .bridge .quote-head{
+    font-family:'Shippori Mincho',serif;text-align:center;font-weight:600;
+    font-size:clamp(19px,4.2vw,25px);line-height:1.85;margin-bottom:40px;
+    color:var(--ink);letter-spacing:.03em;
+  }
+  .bridge-body{max-width:480px;margin:0 auto;text-align:center;line-height:2.3;font-size:15.5px;color:var(--ink-soft);}
+  .bridge-body p{margin-bottom:28px;}
+  .bridge-body .with{font-family:'Shippori Mincho',serif;font-weight:600;font-size:19px;color:var(--turq-deep);letter-spacing:.03em;}
+
+  /* ---------- 4 DIFFERENCES ---------- */
+  .diff{background:var(--paper-2);}
+  .diff-grid{max-width:560px;margin:0 auto;}
+  .diff-item{
+    display:grid;grid-template-columns:56px 1fr;gap:24px;align-items:start;
+    padding:34px 0;border-bottom:1px solid var(--line);
+  }
+  .diff-item:last-child{border-bottom:0;}
+  .diff-item .num{
+    font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--gold);
+    font-weight:400;line-height:1;padding-top:4px;
+  }
+  .diff-item h3{
+    font-family:'Shippori Mincho',serif;font-size:18px;font-weight:600;
+    margin-bottom:8px;color:var(--ink);letter-spacing:.04em;
+  }
+  .diff-item p{font-size:14px;color:var(--ink-soft);line-height:1.95;}
+
+  /* ---------- FUTURE ---------- */
+  .future{text-align:center;padding:130px 30px;}
+  .future .rule-turq{margin-bottom:44px;}
+  .creed{
+    font-family:'Shippori Mincho',serif;font-weight:600;
+    font-size:clamp(21px,4.8vw,29px);line-height:2.05;
+    margin-bottom:52px;letter-spacing:.05em;color:var(--ink);
+  }
+  .creed .a{color:var(--turq-deep);}
+  .creed .div{display:block;width:36px;height:1px;background:var(--gold);margin:30px auto;}
+  .future-body{max-width:440px;margin:0 auto;color:var(--ink-soft);font-size:15.5px;line-height:2.35;}
+  .future-body p{margin-bottom:24px;}
+  .future-body .punch{font-family:'Shippori Mincho',serif;font-weight:600;font-size:18px;color:var(--ink);}
+
+  /* ---------- FINAL CTA ---------- */
+  .final{background:var(--paper-2);text-align:center;padding:120px 30px 130px;}
+  .final h2{
+    font-family:'Shippori Mincho',serif;font-weight:600;
+    font-size:clamp(22px,4.8vw,30px);line-height:1.7;margin-bottom:20px;
+    letter-spacing:.04em;color:var(--ink);
+  }
+  .final h2 .u{border-bottom:1px solid var(--turq);padding-bottom:1px;}
+  .final-body{max-width:440px;margin:36px auto 44px;font-size:14.5px;line-height:2.3;color:var(--ink-soft);letter-spacing:.04em;}
+  .final-body p{margin-bottom:18px;}
+  .limit{
+    display:inline-block;font-family:'Cormorant Garamond',serif;
+    font-size:14px;letter-spacing:.14em;color:var(--gold);
+    padding-bottom:10px;margin-bottom:38px;border-bottom:1px solid var(--gold-soft);
+  }
+  .limit .jp{font-family:'Zen Kaku Gothic New',sans-serif;font-size:13px;color:var(--ink-soft);letter-spacing:.08em;}
+  .cta-solid{
+    color:#fff;background:var(--turq-deep);border:1px solid var(--turq-deep);
+    font-size:16px;padding:20px 54px;
+  }
+  .cta-solid:hover{background:var(--turq);border-color:var(--turq);}
+
+  footer{text-align:center;padding:48px 30px;background:var(--paper);border-top:1px solid var(--line);}
+  footer .fm{font-family:'Cormorant Garamond',serif;font-size:16px;letter-spacing:.36em;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:10px;}
+  footer .fn{font-size:12px;letter-spacing:.16em;color:var(--ink-faint);}
+
+  @media(max-width:560px){
+    .sec{padding:88px 0;}
+    .hero{padding:30px 26px 92px;}
+    .future{padding:96px 26px;}
+    .diff-item{grid-template-columns:44px 1fr;gap:18px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== FIRST VIEW ===== -->
+<header class="hero">
+  <div class="topbar"><span class="brandmark">yuwa Bloom Realm</span></div>
+  <div class="hero-inner">
+    <span class="kicker">看護師20年、ひとり起業家がつくった仕組み</span>
+    <h1>
+      <span class="lead">自動化、諦めるのちょっと待った。</span>
+      <span class="big"><span class="thin accent">月額ほぼ0円</span>でつくる</span>
+      <span class="big">あなただけの集客自動化</span>
+    </h1>
+    <div class="hero-sub">
+      高額な月額システムは、まだちょっと。<br>
+      毎月の固定費を、増やしたくない。<br>
+      ——そんなあなたへ。
+    </div>
+  </div>
+</header>
+
+<!-- ===== EMPATHY ===== -->
+<section class="sec empathy">
+  <div class="wrap narrow">
+    <span class="eyebrow">Before</span>
+    <h2 class="sec-title">お客様に会う前に、<br><span class="u">もう疲れて</span>いませんか？</h2>
+    <div class="rule"></div>
+    <div class="task-list">
+      <span>コメント返信</span>
+      <span>アンケート</span>
+      <span>予約確認</span>
+      <span>Zoom URL</span>
+      <span>リマインド</span>
+    </div>
+    <div class="empathy-body">
+      <p>お客様が来てくれるのは、嬉しい。<br>でも、会えるまでにやることが多すぎる。</p>
+      <p>自動化はしたい。<br>でも、高額な月額システムはまだ怖い。</p>
+      <p class="turn">そんな私が、自分のために<br>作った仕組みがあります。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VIDEO (主役) ===== -->
+<section class="sec video-sec" id="video">
+  <div class="wrap">
+    <span class="eyebrow">Free Video</span>
+    <h2 class="sec-title">月額ほぼ0円で、<br>どこまで自動化できる？</h2>
+    <div class="rule"></div>
+    <p class="vsub">仕組みも、使っているツールも、失敗したことも。<br>この動画では、隠さず全部お見せします。</p>
+    <div class="video-frame">
+      <div class="ratio">
+        <iframe src="https://www.youtube.com/embed/gyo4tWpu9H4" title="月額ほぼ0円でつくる集客自動化" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+    </div>
+    <div class="video-points">
+      <div class="lbl">In this video</div>
+      <ul>
+        <li>ゆわが自動化を作った理由</li>
+        <li>投稿から個別相談までの仕組み</li>
+        <li>実際に使っているツール</li>
+        <li>月額型システムとの違い</li>
+        <li>自動化した先に手に入った働き方</li>
+      </ul>
+    </div>
+    <div class="video-cta">
+      <a href="https://timerex.net/s/hinyarin1210_f06f/c2d4c09a" target="_blank" rel="noopener" class="cta-btn cta-solid">無料個別相談を予約する</a>
+      <p class="cta-note">各月 先着5名様まで</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BRIDGE ===== -->
+<section class="sec bridge">
+  <div class="wrap narrow">
+    <p class="quote-head">「これ、自分ひとりで作るのは<br>難しそう…」<br>そう思った方へ。</p>
+    <div class="rule"></div>
+    <div class="bridge-body" style="margin-top:40px;">
+      <p>使っているものも、仕組みも、動画でお見せした通りです。<br>「自分で作れそう！」という方は、ぜひ挑戦してみてください。</p>
+      <p>でも、<br>自分の場合は何をつなげればいい？<br>途中で分からなくなりそう。<br>一緒に作ってほしい。</p>
+      <p class="with">そんな方とは、<br>私が一緒に作ります。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 4 DIFFERENCES ===== -->
+<section class="sec diff">
+  <div class="wrap">
+    <span class="eyebrow">The Difference</span>
+    <h2 class="sec-title">４つの、ちがい。</h2>
+    <div class="rule"></div>
+    <div class="diff-grid">
+      <div class="diff-item"><div class="num">01</div><div><h3>月額ほぼ0円</h3><p>高額な月額システムを契約しなくても始められる。</p></div></div>
+      <div class="diff-item"><div class="num">02</div><div><h3>あなた専用</h3><p>決まった型に無理やり合わせず、今あるものや仕事に合わせて作る。</p></div></div>
+      <div class="diff-item"><div class="num">03</div><div><h3>完成後も自分で触れる</h3><p>変えたくなった時に、自分で直して育てていける。</p></div></div>
+      <div class="diff-item"><div class="num">04</div><div><h3>最後まで伴走</h3><p>「分からないから諦める」で終わらせない。一緒に動くところまで作る。</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FUTURE ===== -->
+<section class="future">
+  <div class="rule-turq"></div>
+  <p class="creed">
+    あなたじゃなくても<br>できることは、<br>あなたが<span class="a">しなくていい。</span>
+    <span class="div"></span>
+    あなたにしか<br>できないことを、<br>あなたが<span class="a">する。</span>
+  </p>
+  <div class="future-body">
+    <p>朝、スマホを見たら予約が入っている。<br>Zoom案内も、リマインドも終わっている。</p>
+    <p class="punch">だからあなたは、<br>今日会うお客様のことを考えられる。</p>
+    <p>仕組みに時間を奪われるのではなく、<br>お客様に時間を使える働き方へ。</p>
+  </div>
+</section>
+
+<!-- ===== FINAL CTA ===== -->
+<section class="final">
+  <div class="wrap narrow">
+    <span class="eyebrow">Individual Session</span>
+    <h2>あなたに合わせた、<br><span class="u">あなただけ</span>の自動化を。</h2>
+    <div class="rule"></div>
+    <div class="final-body">
+      <p>ひとりでサクサク進めたい方も。<br>隣で一緒に作ってほしい方も。</p>
+      <p>個別相談で今の状況を伺いながら、<br>あなたにはどんな仕組みが合うのか、一緒に考えます。</p>
+    </div>
+    <div class="limit"><span class="jp">一人ひとり伴走するため ─ 各月 先着5名様まで</span></div>
+    <br>
+    <a href="https://timerex.net/s/hinyarin1210_f06f/c2d4c09a" target="_blank" rel="noopener" class="cta-btn cta-solid">無料個別相談を予約する</a>
+  </div>
+</section>
+
+<footer>
+  <span class="fm">yuwa Bloom Realm</span>
+  <span class="fn">桜庭ゆわ</span>
+</footer>
+
+</body>
+</html>
